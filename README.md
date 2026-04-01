@@ -7,30 +7,29 @@
   <img src="https://img.shields.io/badge/DIO-Desafio%20Pr%C3%A1tico-orange?style=for-the-badge" />
 </p>
 
+<p align="center">
+  <a href="https://notebooklm.google.com/notebook/a05acea3-f6d5-46d9-85cf-7028438638d8">
+    🔗 Acessar Caderno no NotebookLM
+  </a>
+</p>
+
 ---
 
 ## 📖 Sobre o Projeto
 
-Este projeto demonstra o uso da **Inteligência Artificial como ferramenta de aprendizagem ativa**, 
-utilizando o **NotebookLM (Google)** para organizar, analisar e sintetizar conteúdos sobre 
-**Educação Financeira Pessoal**.
+Este projeto demonstra o uso da **Inteligência Artificial como ferramenta de aprendizagem ativa**, utilizando o **NotebookLM (Google)** para organizar, analisar e sintetizar conteúdos sobre **Educação Financeira Pessoal**.
 
-A proposta une **curadoria de fontes confiáveis**, **engenharia de prompts** e **pensamento crítico**, 
-resultando em um miniguia estruturado para estudo e revisões futuras — demonstrando na prática 
-como a IA pode potencializar o aprendizado de forma ativa e organizada.
-
-> 🔗 **Acesse o caderno no NotebookLM:**  
-> [https://notebooklm.google.com/notebook/a05acea3-f6d5-46d9-85cf-7028438638d8](https://notebooklm.google.com/notebook/a05acea3-f6d5-46d9-85cf-7028438638d8)
+A proposta une **curadoria de fontes confiáveis**, **engenharia de prompts** e **pensamento crítico**, resultando em um miniguia estruturado para estudo e revisões futuras — demonstrando na prática como a IA pode potencializar o aprendizado de forma ativa e organizada.
 
 ---
 
 ## 🎯 Objetivos de Estudo
 
-- ✅ Compreender os fundamentos da educação financeira  
-- ✅ Aprender a organizar receitas e despesas pessoais  
-- ✅ Entender o impacto dos juros simples e compostos no dia a dia  
-- ✅ Identificar causas e soluções para o endividamento  
-- ✅ Conhecer os primeiros passos no mundo dos investimentos  
+- ✅ Compreender os fundamentos da educação financeira
+- ✅ Aprender a organizar receitas e despesas pessoais
+- ✅ Entender o impacto dos juros simples e compostos no dia a dia
+- ✅ Identificar causas e soluções para o endividamento
+- ✅ Conhecer os primeiros passos no mundo dos investimentos
 
 ---
 
@@ -38,18 +37,18 @@ como a IA pode potencializar o aprendizado de forma ativa e organizada.
 
 Foram utilizadas **10 fontes abertas e confiáveis**, adicionadas ao NotebookLM:
 
-| # | Instituição | Tipo |
-|---|-------------|------|
-| 1 | Banco Central do Brasil | PDF Oficial |
-| 2 | Comissão de Valores Mobiliários (CVM) | Cartilha |
-| 3 | ANBIMA | Guia de Investimentos |
-| 4 | Serasa | Artigo sobre endividamento |
-| 5 | Fundação Getulio Vargas (FGV) | Material Acadêmico |
-| 6 | Banco Mundial | Estudo Global |
-| 7 | OCDE | Pesquisa Comportamental |
-| 8 | Sebrae | Planejamento Financeiro |
-| 9 | Portal do Investidor | Conteúdo Educacional |
-| 10 | Exame | Artigo de Mercado |
+| # | Instituição | Tipo | Link |
+|---|-------------|------|------|
+| 1 | Banco Central do Brasil | PDF Oficial | [bcb.gov.br](https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf) |
+| 2 | Comissão de Valores Mobiliários (CVM) | Cartilha | [investidor.gov.br](https://gmw.investidor.gov.br/wp-content/uploads/2021/03/livro_TOP_planejamento_financeiro_pessoal.pdf) |
+| 3 | ANBIMA | Guia de Investimentos | [anbima.com.br](https://www.anbima.com.br/data/files/74/40/1D/33/466A4810EA926748882BA2A8/CPA-10-Cap4.pdf) |
+| 4 | Serasa | Artigo sobre endividamento | [serasa.com.br](https://www.serasa.com.br/educacao-financeira) |
+| 5 | Fundação Getulio Vargas (FGV) | Material Acadêmico | [fgv.br](https://fgv.br) |
+| 6 | Banco Mundial | Estudo Global | [worldbank.org](https://worldbank.org) |
+| 7 | OCDE | Pesquisa Comportamental | [oecd.org](https://oecd.org) |
+| 8 | Sebrae | Planejamento Financeiro | [sebrae.com.br](https://sebrae.com.br) |
+| 9 | Portal do Investidor | Conteúdo Educacional | [investidor.gov.br](https://investidor.gov.br) |
+| 10 | Exame | Artigo de Mercado | [exame.com](https://exame.com) |
 
 ---
 
@@ -59,7 +58,7 @@ Foram testadas **5 abordagens diferentes de prompts** para explorar as capacidad
 
 ### 🔹 Prompt 1 — Resumo
 ```
-Resuma os principais conceitos deste material em linguagem simples.
+Resuma o conceito de Educação Financeira Pessoal em 3 linhas para um iniciante.
 ```
 **Resultado:** Gerou um resumo claro e organizado, ideal para a primeira leitura do conteúdo.
 
@@ -67,7 +66,7 @@ Resuma os principais conceitos deste material em linguagem simples.
 
 ### 🔹 Prompt 2 — Explicação com Exemplo
 ```
-Explique o conceito de juros compostos com um exemplo prático.
+Explique o conceito de Juros Compostos com exemplos práticos do dia a dia.
 ```
 **Resultado:** Resposta didática com exemplos do cotidiano, facilitando a compreensão do conceito.
 
@@ -75,7 +74,7 @@ Explique o conceito de juros compostos com um exemplo prático.
 
 ### 🔹 Prompt 3 — Comparação
 ```
-Compare renda fixa e renda variável.
+Compare Renda Fixa e Renda Variável: definição, riscos, vantagens e quando usar cada uma.
 ```
 **Resultado:** Resposta estruturada destacando diferenças, níveis de risco e indicações de uso.
 
@@ -83,7 +82,7 @@ Compare renda fixa e renda variável.
 
 ### 🔹 Prompt 4 — Aplicação Prática
 ```
-Crie um plano financeiro para alguém que ganha R$ 2.500 por mês.
+Crie um plano financeiro básico para alguém que ganha R$ 2.500 por mês.
 ```
 **Resultado:** A IA gerou um modelo prático e personalizado de organização financeira mensal.
 
@@ -91,9 +90,9 @@ Crie um plano financeiro para alguém que ganha R$ 2.500 por mês.
 
 ### 🔹 Prompt 5 — Revisão
 ```
-Quais são os principais pontos que preciso revisar?
+Crie 5 perguntas de múltipla escolha sobre Educação Financeira Pessoal com gabarito comentado.
 ```
-**Resultado:** Listagem objetiva dos tópicos mais relevantes para consolidar o aprendizado.
+**Resultado:** Quiz objetivo com gabarito explicado, excelente para fixar o aprendizado.
 
 ---
 
@@ -106,6 +105,7 @@ Acompanhamento sistemático de receitas e despesas para melhor organização e t
 - Registrar todos os gastos diariamente
 - Separar despesas fixas e variáveis
 - Definir metas de economia mensais
+- Priorizar a poupança antes dos gastos
 
 ---
 
@@ -115,17 +115,17 @@ Acompanhamento sistemático de receitas e despesas para melhor organização e t
 |---|---|---|
 | **Base de cálculo** | Sobre o valor inicial | Sobre valor + juros acumulados |
 | **Crescimento** | Linear | Exponencial |
-| **Impacto** | Menor ao longo do tempo | Maior — pode ser aliado ou vilão |
+| **Impacto** | Menor ao longo do tempo | Pode ser aliado ou vilão |
+| **Exemplo** | Empréstimo pessoal simples | Cartão de crédito / investimentos |
 
 **Fórmula dos Juros Compostos:**
 ```
 M = P × (1 + i)^t
 
-Onde:
 M = Montante final
 P = Principal (valor inicial)
-i = Taxa de juros
-t = Tempo
+i = Taxa de juros por período
+t = Número de períodos
 ```
 
 ---
@@ -149,8 +149,8 @@ t = Tempo
 
 | Tipo | Risco | Retorno | Exemplos |
 |------|-------|---------|----------|
-| Renda Fixa | Baixo | Previsível | CDB, Tesouro Direto, LCI |
-| Renda Variável | Alto | Potencialmente maior | Ações, FIIs, ETFs |
+| Renda Fixa | Baixo | Previsível | CDB, Tesouro Direto, LCI, LCA |
+| Renda Variável | Alto | Potencialmente maior | Ações, FIIs, ETFs, Criptomoedas |
 
 > 💡 **Dica:** Comece pela reserva de emergência (6 meses de gastos) em renda fixa de alta liquidez, como o Tesouro Selic.
 
@@ -160,46 +160,43 @@ t = Tempo
 
 | Termo | Definição |
 |-------|-----------|
-| **Juros compostos** | Juros calculados sobre o capital mais os juros já acumulados |
+| **Juros compostos** | Juros calculados sobre o capital mais os juros já acumulados — "juros sobre juros" |
 | **Liquidez** | Facilidade de converter um ativo em dinheiro sem perda de valor |
-| **Renda fixa** | Investimento com retorno previsível definido na contratação |
-| **Inflação** | Aumento geral do nível de preços que reduz o poder de compra |
+| **Renda fixa** | Investimento com retorno previsível definido no momento da aplicação |
+| **Inflação** | Aumento geral dos preços que reduz o poder de compra da moeda |
 | **Diversificação** | Estratégia de distribuir investimentos em diferentes ativos para reduzir riscos |
 | **Reserva de emergência** | Valor guardado para imprevistos, equivalente a 3 a 6 meses de gastos |
-| **Patrimônio líquido** | Diferença entre o que você possui e o que você deve |
+| **Patrimônio líquido** | Diferença entre tudo que você possui e tudo que você deve |
+
+> 💡 Prompt utilizado para geração:
+> *"Explique o termo Juros Compostos como se eu tivesse 15 anos, sem usar linguagem técnica."*
 
 ---
 
 ## 🔁 Prompts Reutilizáveis
 
-Use estes prompts no NotebookLM para revisões e aprofundamento:
+Prompts testados e validados — prontos para usar no NotebookLM:
 ```
-📌 Resumo:
-"Resuma o conceito de Educação Financeira Pessoal
-em 3 linhas para um iniciante."
+📌 RESUMO
+"Resuma o conceito de Educação Financeira Pessoal em 3 linhas para um iniciante."
 
-📌 Explicação:
-"Explique o conceito de Juros Compostos com
-exemplos práticos do dia a dia."
+📌 EXPLICAÇÃO
+"Explique o conceito de Juros Compostos com exemplos práticos do dia a dia."
 
-📌 Comparação:
-"Compare Renda Fixa e Renda Variável:
-definição, riscos, vantagens e quando usar cada uma."
+📌 COMPARAÇÃO
+"Compare Renda Fixa e Renda Variável: definição, riscos, vantagens e quando usar."
 
-📌 Plano prático:
-"Crie um plano financeiro básico para alguém
-que ganha R$ 2.500 por mês."
+📌 PLANO PRÁTICO
+"Crie um plano financeiro básico para alguém que ganha R$ 2.500 por mês."
 
-📌 Quiz de revisão:
-"Crie 5 perguntas de múltipla escolha sobre
-Educação Financeira Pessoal com gabarito comentado."
+📌 QUIZ
+"Crie 5 perguntas de múltipla escolha sobre Educação Financeira Pessoal com gabarito comentado."
 
-📌 Glossário:
-"Explique o termo Juros Compostos como se
-eu tivesse 15 anos, sem usar linguagem técnica."
+📌 GLOSSÁRIO
+"Explique o termo Juros Compostos como se eu tivesse 15 anos, sem usar linguagem técnica."
 
-📌 Checklist:
-"Gere um checklist de boas práticas financeiras com base nas fontes"
+📌 CHECKLIST
+"Gere um checklist de boas práticas financeiras com base nas fontes do caderno."
 ```
 
 ---
@@ -208,38 +205,44 @@ eu tivesse 15 anos, sem usar linguagem técnica."
 
 | Desafio | Aprendizado |
 |---------|-------------|
-| Respostas iniciais genéricas | Prompts específicos geram respostas melhores |
-| IA sem contexto adequado | Detalhar o perfil e objetivo melhora os resultados |
-| Informações não verificadas | Sempre validar as respostas com as fontes originais |
+| Respostas iniciais genéricas | Prompts específicos geram respostas muito melhores |
+| IA sem contexto suficiente | Detalhar perfil e objetivo melhora os resultados |
+| Informações sem verificação | Sempre validar as respostas com as fontes originais |
 
-> 💡 **Insight principal:** A qualidade da resposta está diretamente ligada à qualidade do prompt.  
+> 💡 **Insight principal:**
+> A qualidade da resposta está diretamente ligada à qualidade do prompt.
 > Quanto mais claro e específico o input, mais útil e preciso o output.
 
 ---
 
 ## 🚀 Conclusão
 
-Este projeto evidencia como a **Inteligência Artificial pode ser uma aliada poderosa no aprendizado**, 
-permitindo maior organização, compreensão e aplicação prática do conhecimento financeiro.
+Este projeto evidencia como a **Inteligência Artificial pode ser uma aliada poderosa no aprendizado**, permitindo maior organização, compreensão e aplicação prática do conhecimento financeiro.
 
-A combinação de **curadoria de fontes confiáveis + engenharia de prompts + análise crítica** 
-transforma o estudo em um processo mais eficiente, estruturado e personalizado.
+A combinação de **curadoria de fontes confiáveis + engenharia de prompts + análise crítica** transforma o estudo em um processo mais eficiente, estruturado e personalizado.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+<p>
+  <img src="https://img.shields.io/badge/NotebookLM-Google-blue?style=flat-square&logo=google" />
+  <img src="https://img.shields.io/badge/Markdown-README-lightgrey?style=flat-square&logo=markdown" />
+  <img src="https://img.shields.io/badge/GitHub-Repositório-black?style=flat-square&logo=github" />
+</p>
 
 ---
 
 ## 👤 Autor
 
-<table>
-  <tr>
-    <td align="center">
-      <b>André Tavares Diniz Junior</b><br/>
-      Projeto desenvolvido como parte do desafio prático de IA Generativa da DIO
-    </td>
-  </tr>
-</table>
+**André Tavares Diniz Junior**
+
+[![GitHub](https://img.shields.io/badge/GitHub-andrejr110497-black?style=flat-square&logo=github)](https://github.com/andrejr110497)
+
+> Projeto desenvolvido como parte do desafio prático de **IA Generativa** da **DIO — Digital Innovation One**
 
 ---
 
 <p align="center">
-  Feito com 💙 e IA | DIO — Digital Innovation One
+  Feito com 💙 e Inteligência Artificial | DIO — Digital Innovation One
 </p>
